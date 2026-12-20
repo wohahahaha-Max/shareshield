@@ -11,3 +11,9 @@ Adversarial synthetic set, 60 images (blur / small font / JPEG / hard negatives 
 - Known failure: blurred emails misread by OCR (box still placed, text mismatch)
 
 Built for ForgeHacks December 2026, AI + Cybersecurity track.
+
+## Metrics definition
+TP=85, FN=5, FP=5 on supported entities (90). Recall=TP/(TP+FN)=94.4%, precision=TP/(TP+FP)=94.4%.
+Labels and raw results: eval/labels.json, eval/results.json.
+Export is canvas pixel redaction (not CSS overlay); solid is the default and safest mode. Blur/pixelate can be partially reversible at low strength — use solid for real secrets.
+Zero-upload means the screenshot is never sent anywhere; the OCR engine itself loads from CDN on first scan. Verify in DevTools Network panel: no request carries your image.

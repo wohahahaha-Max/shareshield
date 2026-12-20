@@ -1,0 +1,752 @@
+[
+ {
+  "file": "eval2-00-blur.png",
+  "scene": "blur",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13530246633"
+   },
+   {
+    "kind": "email",
+    "value": "user0@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-01-small.png",
+  "scene": "small",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13697366946"
+   },
+   {
+    "kind": "email",
+    "value": "user1@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-02-jpeg.png",
+  "scene": "jpeg",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13019722233"
+   },
+   {
+    "kind": "email",
+    "value": "user2@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-03-hardneg.png",
+  "scene": "hardneg",
+  "entities": []
+ },
+ {
+  "file": "eval2-04-address.png",
+  "scene": "address",
+  "entities": [
+   {
+    "kind": "address",
+    "value": "Guandu"
+   },
+   {
+    "kind": "phone",
+    "value": "13168202938"
+   }
+  ]
+ },
+ {
+  "file": "eval2-05-mixed.png",
+  "scene": "mixed",
+  "entities": [
+   {
+    "kind": "email",
+    "value": "user5@example.com"
+   },
+   {
+    "kind": "long",
+    "value": "202642301241"
+   }
+  ]
+ },
+ {
+  "file": "eval2-06-blur.png",
+  "scene": "blur",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13183960310"
+   },
+   {
+    "kind": "email",
+    "value": "user6@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-07-small.png",
+  "scene": "small",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13617933677"
+   },
+   {
+    "kind": "email",
+    "value": "user7@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-08-jpeg.png",
+  "scene": "jpeg",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13926616417"
+   },
+   {
+    "kind": "email",
+    "value": "user8@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-09-hardneg.png",
+  "scene": "hardneg",
+  "entities": []
+ },
+ {
+  "file": "eval2-10-address.png",
+  "scene": "address",
+  "entities": [
+   {
+    "kind": "address",
+    "value": "Guandu"
+   },
+   {
+    "kind": "phone",
+    "value": "13039673100"
+   }
+  ]
+ },
+ {
+  "file": "eval2-11-mixed.png",
+  "scene": "mixed",
+  "entities": [
+   {
+    "kind": "email",
+    "value": "user11@example.com"
+   },
+   {
+    "kind": "long",
+    "value": "202627874421"
+   }
+  ]
+ },
+ {
+  "file": "eval2-12-blur.png",
+  "scene": "blur",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13466255890"
+   },
+   {
+    "kind": "email",
+    "value": "user12@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-13-small.png",
+  "scene": "small",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13282569631"
+   },
+   {
+    "kind": "email",
+    "value": "user13@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-14-jpeg.png",
+  "scene": "jpeg",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13186626738"
+   },
+   {
+    "kind": "email",
+    "value": "user14@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-15-hardneg.png",
+  "scene": "hardneg",
+  "entities": []
+ },
+ {
+  "file": "eval2-16-address.png",
+  "scene": "address",
+  "entities": [
+   {
+    "kind": "address",
+    "value": "Guandu"
+   },
+   {
+    "kind": "phone",
+    "value": "13523076910"
+   }
+  ]
+ },
+ {
+  "file": "eval2-17-mixed.png",
+  "scene": "mixed",
+  "entities": [
+   {
+    "kind": "email",
+    "value": "user17@example.com"
+   },
+   {
+    "kind": "long",
+    "value": "202685748230"
+   }
+  ]
+ },
+ {
+  "file": "eval2-18-blur.png",
+  "scene": "blur",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13093082061"
+   },
+   {
+    "kind": "email",
+    "value": "user18@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-19-small.png",
+  "scene": "small",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13376627625"
+   },
+   {
+    "kind": "email",
+    "value": "user19@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-20-jpeg.png",
+  "scene": "jpeg",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13867390467"
+   },
+   {
+    "kind": "email",
+    "value": "user20@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-21-hardneg.png",
+  "scene": "hardneg",
+  "entities": []
+ },
+ {
+  "file": "eval2-22-address.png",
+  "scene": "address",
+  "entities": [
+   {
+    "kind": "address",
+    "value": "Guandu"
+   },
+   {
+    "kind": "phone",
+    "value": "13334127884"
+   }
+  ]
+ },
+ {
+  "file": "eval2-23-mixed.png",
+  "scene": "mixed",
+  "entities": [
+   {
+    "kind": "email",
+    "value": "user23@example.com"
+   },
+   {
+    "kind": "long",
+    "value": "202687097845"
+   }
+  ]
+ },
+ {
+  "file": "eval2-24-blur.png",
+  "scene": "blur",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13480490681"
+   },
+   {
+    "kind": "email",
+    "value": "user24@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-25-small.png",
+  "scene": "small",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13756100526"
+   },
+   {
+    "kind": "email",
+    "value": "user25@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-26-jpeg.png",
+  "scene": "jpeg",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13748646352"
+   },
+   {
+    "kind": "email",
+    "value": "user26@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-27-hardneg.png",
+  "scene": "hardneg",
+  "entities": []
+ },
+ {
+  "file": "eval2-28-address.png",
+  "scene": "address",
+  "entities": [
+   {
+    "kind": "address",
+    "value": "Guandu"
+   },
+   {
+    "kind": "phone",
+    "value": "13275627516"
+   }
+  ]
+ },
+ {
+  "file": "eval2-29-mixed.png",
+  "scene": "mixed",
+  "entities": [
+   {
+    "kind": "email",
+    "value": "user29@example.com"
+   },
+   {
+    "kind": "long",
+    "value": "202699686414"
+   }
+  ]
+ },
+ {
+  "file": "eval2-30-blur.png",
+  "scene": "blur",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13184903659"
+   },
+   {
+    "kind": "email",
+    "value": "user30@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-31-small.png",
+  "scene": "small",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13952110478"
+   },
+   {
+    "kind": "email",
+    "value": "user31@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-32-jpeg.png",
+  "scene": "jpeg",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13557000147"
+   },
+   {
+    "kind": "email",
+    "value": "user32@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-33-hardneg.png",
+  "scene": "hardneg",
+  "entities": []
+ },
+ {
+  "file": "eval2-34-address.png",
+  "scene": "address",
+  "entities": [
+   {
+    "kind": "address",
+    "value": "Guandu"
+   },
+   {
+    "kind": "phone",
+    "value": "13473632401"
+   }
+  ]
+ },
+ {
+  "file": "eval2-35-mixed.png",
+  "scene": "mixed",
+  "entities": [
+   {
+    "kind": "email",
+    "value": "user35@example.com"
+   },
+   {
+    "kind": "long",
+    "value": "202651554798"
+   }
+  ]
+ },
+ {
+  "file": "eval2-36-blur.png",
+  "scene": "blur",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13969812891"
+   },
+   {
+    "kind": "email",
+    "value": "user36@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-37-small.png",
+  "scene": "small",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13461780050"
+   },
+   {
+    "kind": "email",
+    "value": "user37@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-38-jpeg.png",
+  "scene": "jpeg",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13513028344"
+   },
+   {
+    "kind": "email",
+    "value": "user38@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-39-hardneg.png",
+  "scene": "hardneg",
+  "entities": []
+ },
+ {
+  "file": "eval2-40-address.png",
+  "scene": "address",
+  "entities": [
+   {
+    "kind": "address",
+    "value": "Guandu"
+   },
+   {
+    "kind": "phone",
+    "value": "13348578460"
+   }
+  ]
+ },
+ {
+  "file": "eval2-41-mixed.png",
+  "scene": "mixed",
+  "entities": [
+   {
+    "kind": "email",
+    "value": "user41@example.com"
+   },
+   {
+    "kind": "long",
+    "value": "202663404922"
+   }
+  ]
+ },
+ {
+  "file": "eval2-42-blur.png",
+  "scene": "blur",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13676640001"
+   },
+   {
+    "kind": "email",
+    "value": "user42@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-43-small.png",
+  "scene": "small",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13132329304"
+   },
+   {
+    "kind": "email",
+    "value": "user43@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-44-jpeg.png",
+  "scene": "jpeg",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13763907779"
+   },
+   {
+    "kind": "email",
+    "value": "user44@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-45-hardneg.png",
+  "scene": "hardneg",
+  "entities": []
+ },
+ {
+  "file": "eval2-46-address.png",
+  "scene": "address",
+  "entities": [
+   {
+    "kind": "address",
+    "value": "Guandu"
+   },
+   {
+    "kind": "phone",
+    "value": "13847369042"
+   }
+  ]
+ },
+ {
+  "file": "eval2-47-mixed.png",
+  "scene": "mixed",
+  "entities": [
+   {
+    "kind": "email",
+    "value": "user47@example.com"
+   },
+   {
+    "kind": "long",
+    "value": "202661061966"
+   }
+  ]
+ },
+ {
+  "file": "eval2-48-blur.png",
+  "scene": "blur",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13330256261"
+   },
+   {
+    "kind": "email",
+    "value": "user48@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-49-small.png",
+  "scene": "small",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13133651543"
+   },
+   {
+    "kind": "email",
+    "value": "user49@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-50-jpeg.png",
+  "scene": "jpeg",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13241132723"
+   },
+   {
+    "kind": "email",
+    "value": "user50@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-51-hardneg.png",
+  "scene": "hardneg",
+  "entities": []
+ },
+ {
+  "file": "eval2-52-address.png",
+  "scene": "address",
+  "entities": [
+   {
+    "kind": "address",
+    "value": "Guandu"
+   },
+   {
+    "kind": "phone",
+    "value": "13410549434"
+   }
+  ]
+ },
+ {
+  "file": "eval2-53-mixed.png",
+  "scene": "mixed",
+  "entities": [
+   {
+    "kind": "email",
+    "value": "user53@example.com"
+   },
+   {
+    "kind": "long",
+    "value": "202681751584"
+   }
+  ]
+ },
+ {
+  "file": "eval2-54-blur.png",
+  "scene": "blur",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13591847639"
+   },
+   {
+    "kind": "email",
+    "value": "user54@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-55-small.png",
+  "scene": "small",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13952763335"
+   },
+   {
+    "kind": "email",
+    "value": "user55@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-56-jpeg.png",
+  "scene": "jpeg",
+  "entities": [
+   {
+    "kind": "phone",
+    "value": "13279188088"
+   },
+   {
+    "kind": "email",
+    "value": "user56@example.com"
+   }
+  ]
+ },
+ {
+  "file": "eval2-57-hardneg.png",
+  "scene": "hardneg",
+  "entities": []
+ },
+ {
+  "file": "eval2-58-address.png",
+  "scene": "address",
+  "entities": [
+   {
+    "kind": "address",
+    "value": "Guandu"
+   },
+   {
+    "kind": "phone",
+    "value": "13663550032"
+   }
+  ]
+ },
+ {
+  "file": "eval2-59-mixed.png",
+  "scene": "mixed",
+  "entities": [
+   {
+    "kind": "email",
+    "value": "user59@example.com"
+   },
+   {
+    "kind": "long",
+    "value": "202674628898"
+   }
+  ]
+ }
+]
