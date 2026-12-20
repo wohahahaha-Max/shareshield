@@ -17,3 +17,8 @@ TP=85, FN=5, FP=5 on supported entities (90). Recall=TP/(TP+FN)=94.4%, precision
 Labels and raw results: eval/labels.json, eval/results.json.
 Export is canvas pixel redaction (not CSS overlay); solid is the default and safest mode. Blur/pixelate can be partially reversible at low strength — use solid for real secrets.
 Zero-upload means the screenshot is never sent anywhere; the OCR engine itself loads from CDN on first scan. Verify in DevTools Network panel: no request carries your image.
+
+## Threat model
+Protects: structured identifiers (phone/email/ID/card/order), QR codes, labelled fields, EXIF/metadata on export.
+Does not guarantee: unstructured names/addresses without labels, handwriting, heavily blurred or tilted text, faces (manual box them).
+False-positive control: context guards skip long numbers on tracking/timestamp/SKU/price/version lines — this cut false positives from 35 to 5 on the adversarial set without losing recall.
