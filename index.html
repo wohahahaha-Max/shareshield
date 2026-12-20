@@ -5,8 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ShareShield — Catch what you forgot to hide</title>
 <style>
+  /* Design defaults first (Intelligent UI lesson): tokens decide the floor,
+     components inherit good spacing/type/color with zero extra decisions. */
+  :root{--bg:#0f1420;--surface:#111a29;--surface2:#182439;--line:#22314a;--line2:#2b3b52;
+    --text:#eef2f7;--muted:#a7b3c4;--faint:#7d8aa0;--accent:#5eead4;--on-accent:#0b1220;
+    --r-lg:18px;--r-md:12px;--r-sm:10px;--pad:18px;--gap:20px}
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,#0f1420,#16202f);color:#eef2f7;min-height:100vh}
+  body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,var(--bg),#16202f);color:var(--text);min-height:100vh;line-height:1.5}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
   header{padding:28px 28px 4px;max-width:1180px;margin:0 auto}
   header h1{margin:0;font-size:30px;letter-spacing:-.02em}
   header h1 .shield{color:#5eead4}
