@@ -186,7 +186,10 @@ document.getElementById("scan").addEventListener("click",function(){
   if(!img)return;
   setStatus("Reading text locally… first scan downloads the OCR engine.");
   Tesseract.recognize(cv,"eng+chi_sim",{logger:function(m){
-    if(m.status==="recognizing text")setStatus("Scanning… "+Math.round(m.progress*100)+"%");
+    var pct=Math.round((m.progress||0)*100)+"%";
+    if(m.status==="recognizing text")setStatus("Scanning locally… "+pct);
+    else if(m.status.indexOf("loading")===0||m.status.indexOf("initializ")===0)
+      setStatus("Loading the OCR engine (first scan only, your image stays on this device)… "+pct);
   }}).then(function(res){
     boxes=boxes.filter(function(b){return b.level==="manual";});
     var words=((res.data&&res.data.words)||[]).filter(function(w){return (w.text||"").trim();});
