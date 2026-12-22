@@ -94,6 +94,7 @@
 <script>
 "use strict";
 var img=null, boxes=[], manualMode=false, dragStart=null;
+var srcCv=document.createElement("canvas"); // pristine copy: OCR/QR read this, never the annotated display canvas
 var cv=document.getElementById("cv"), ctx=cv.getContext("2d");
 var drop=document.getElementById("drop"), fileEl=document.getElementById("file");
 var statusEl=document.getElementById("status"), riskEl=document.getElementById("risk");
@@ -114,6 +115,8 @@ function loadImage(src){
   i.onload=function(){
     img=i; boxes=[];
     cv.width=i.naturalWidth; cv.height=i.naturalHeight;
+    srcCv.width=i.naturalWidth; srcCv.height=i.naturalHeight;
+    srcCv.getContext("2d").drawImage(i,0,0);
     drop.style.display="none";
     document.getElementById("canvasWrap").style.display="block";
     document.getElementById("toolbar").style.display="flex";
@@ -185,7 +188,7 @@ function renderRisk(){
 document.getElementById("scan").addEventListener("click",function(){
   if(!img)return;
   setStatus("Reading text locally… first scan downloads the OCR engine.");
-  Tesseract.recognize(cv,"eng+chi_sim",{logger:function(m){
+  Tesseract.recognize(srcCv,"eng+chi_sim",{logger:function(m){
     var pct=Math.round((m.progress||0)*100)+"%";
     if(m.status==="recognizing text")setStatus("Scanning locally… "+pct);
     else if(m.status.indexOf("loading")===0||m.status.indexOf("initializ")===0)
@@ -248,12 +251,20 @@ document.getElementById("scan").addEventListener("click",function(){
     boxes=boxes.concat(kept);
     // QR codes (local, jsQR)
     try{
-      var idata=ctx.getImageData(0,0,cv.width,cv.height);
-      var qr=window.jsQR?jsQR(idata.data,cv.width,cv.height):null;
-      if(qr&&qr.location){
+      // jsQR finds one code per pass: paint each found code white on a
+      // working copy and rescan, so a second QR (payment + group) is caught too.
+      var qc=document.createElement("canvas");qc.width=srcCv.width;qc.height=srcCv.height;
+      var qctx=qc.getContext("2d");qctx.drawImage(srcCv,0,0);
+      for(var qi=0;qi<5&&window.jsQR;qi++){
+        var idata=qctx.getImageData(0,0,qc.width,qc.height);
+        var qr=jsQR(idata.data,qc.width,qc.height);
+        if(!qr||!qr.location)break;
         var xs=[qr.location.topLeftCorner.x,qr.location.topRightCorner.x,qr.location.bottomLeftCorner.x,qr.location.bottomRightCorner.x];
         var ys=[qr.location.topLeftCorner.y,qr.location.topRightCorner.y,qr.location.bottomLeftCorner.y,qr.location.bottomRightCorner.y];
-        boxes.push({kind:"QR code",level:"high",value:qr.data||"",x:Math.min.apply(null,xs),y:Math.min.apply(null,ys),w:Math.max.apply(null,xs)-Math.min.apply(null,xs),h:Math.max.apply(null,ys)-Math.min.apply(null,ys),on:true});
+        var qx=Math.min.apply(null,xs),qy=Math.min.apply(null,ys);
+        var qw=Math.max.apply(null,xs)-qx,qh=Math.max.apply(null,ys)-qy;
+        boxes.push({kind:"QR code",level:"high",value:qr.data||"",x:qx,y:qy,w:qw,h:qh,on:true});
+        qctx.fillStyle="#ffffff";qctx.fillRect(qx-4,qy-4,qw+8,qh+8);
       }
     }catch(e){}
     // anchor words: address/name labels -> mask rest of line
@@ -264,8 +275,11 @@ document.getElementById("scan").addEventListener("click",function(){
       }
     });
     render(); renderRisk();
+    document.getElementById("download").disabled=false; // zero hits: still allow metadata-stripped export
+    if(!boxes.length)summaryEl.textContent="Scan done: nothing matched. Eyeball it, add boxes manually if needed, or download the metadata-stripped copy.";
     setStatus(boxes.length?("Scan done: "+boxes.length+" spot(s). Review before downloading."):"Scan done: nothing matched. Still eyeball it, and add boxes manually if needed.");
   }).catch(function(err){
+    document.getElementById("download").disabled=false;
     setStatus("OCR failed ("+err.message+"). You can still add boxes manually.");
   });
 });
@@ -305,7 +319,7 @@ document.getElementById("download").addEventListener("click",function(){
   var style=document.getElementById("style").value;
   boxes.forEach(function(b){
     if(!b.on)return;
-    var pad=4,x=Math.max(0,b.x-pad),y=Math.max(0,b.y-pad);
+    var pad=(style==="blur"?16:4),x=Math.max(0,b.x-pad),y=Math.max(0,b.y-pad); // blur pad must exceed the 12px radius
     var w=Math.min(out.width-x,b.w+pad*2),h=Math.min(out.height-y,b.h+pad*2);
     if(style==="solid"){o.fillStyle="#111827";o.fillRect(x,y,w,h);}
     else if(style==="pixel"){
@@ -316,6 +330,7 @@ document.getElementById("download").addEventListener("click",function(){
     }else{
       var t2=document.createElement("canvas");t2.width=Math.max(1,w);t2.height=Math.max(1,h);
       var tc=t2.getContext("2d");tc.filter="blur(12px)";tc.drawImage(out,x,y,w,h,0,0,w,h);
+      o.fillStyle="#111827";o.fillRect(x,y,w,h); // opaque underlay: semi-transparent blur edges can't leak the original
       o.drawImage(t2,x,y);
     }
   });
